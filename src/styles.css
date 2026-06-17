@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #17324d;
+  background: #f7fee7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+button,
+[role="button"] {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.touch-target {
+  min-height: 48px;
+  min-width: 48px;
+}
+
+.bg-play {
+  background:
+    radial-gradient(circle at 16% 18%, rgba(255, 183, 3, 0.22), transparent 26%),
+    radial-gradient(circle at 88% 12%, rgba(56, 189, 248, 0.22), transparent 28%),
+    linear-gradient(135deg, #ecfccb 0%, #e0f2fe 48%, #fff7ed 100%);
+}
+
+.confetti-piece {
+  position: absolute;
+  width: 10px;
+  height: 14px;
+  border-radius: 3px;
+}

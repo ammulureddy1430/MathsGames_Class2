@@ -1,0 +1,9 @@
+{
+  "name": "Pehchaan Math Play - Class 2",
+  "short_name": "Math Play",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7fee7",
+  "theme_color": "#22c55e",
+  "icons": []
+}
